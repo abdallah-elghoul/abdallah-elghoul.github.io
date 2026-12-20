@@ -47,7 +47,9 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 .reel{margin-top:56px}
 .reel .lab{display:flex;justify-content:space-between;gap:12px}
 .role{color:var(--acc);font-weight:500;font-size:18px}
-.hero h1{font-size:clamp(42px,6vw,64px);margin:8px 0 18px}
+.hero h1.value{font-size:clamp(28px,3.8vw,42px);line-height:1.4;margin:0 0 18px}
+.who{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:14px}
+.nm{font:700 24px "Alexandria","Inter",sans-serif}
 .hero p{color:#d3d6d2;font-size:18px;margin:0 0 28px;max-width:54ch}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);font-family:inherit}
@@ -196,14 +198,14 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-si
    <div class="intro">
     <div class="pic"><span class="corner a"></span><span class="corner b"></span><img src="photo.jpg" alt="Abdallah Elghoul"><span class="tag"><span class="rec"></span>REC · ISTANBUL</span></div>
     <div>
-      <div class="role"><span class="ar">مونتير ومصمم موشن جرافيك</span><span class="en">Video editor &amp; motion designer</span></div>
-      <h1><span class="ar">عبدالله الغول</span><span class="en">Abdallah Elghoul</span></h1>
+      <h1 class="value"><span class="ar">أحوّل اللقطات الخام إلى فيديو يُقنع ويبيع، ويشدّ المشاهد حتى آخر ثانية.</span><span class="en">I turn raw footage into videos that persuade, sell and hold attention to the last second.</span></h1>
+      <div class="who"><span class="nm"><span class="ar">عبدالله الغول</span><span class="en">Abdallah Elghoul</span></span><span class="role"><span class="ar">مونتير ومصمم موشن جرافيك</span><span class="en">Video editor &amp; motion designer</span></span></div>
       <p class="ar">مونتير ومصمم موشن جرافيك بخبرة تتجاوز ست سنوات في الإعلانات التجارية والبرامج التلفزيونية ومحتوى منصات التواصل. أعمل مع الوكالات والقنوات والعلامات التجارية على تحويل المادة الخام إلى فيديو واضح الرسالة ومتقن الإيقاع، وأوظّف أدوات الذكاء الاصطناعي لتسريع الإنتاج ورفع جودته.</p>
       <p class="en">Video editor and motion designer with six-plus years in commercials, TV programs and social media content. I work with agencies, channels and brands to turn raw footage into videos with a clear message and tight pacing, and I use AI tools to speed up production and raise its quality.</p>
       <div class="btns">
         <a class="btn pri" href="#work"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span class="ar">شاهد الأعمال</span><span class="en">See the work</span></a>
         <a class="btn" href="https://wa.me/905538394708" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="ar">تواصل عبر واتساب</span><span class="en">WhatsApp</span></a>
-        <button class="btn" id="pdf" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span class="ar">نسخة PDF</span><span class="en">PDF version</span></button>
+        <a class="btn" id="pdf" href="https://abdallah-elghoul.github.io/Abdallah-Elghoul-CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span class="ar">تحميل السي في PDF</span><span class="en">Download CV (PDF)</span></a>
       </div>
       <div class="meta"><span class="ltr">+90 553 839 47 08</span><span class="ltr">abdallahalghol22@gmail.com</span><span class="ar">إسطنبول، تركيا</span><span class="en">Istanbul, Turkey</span></div>
     </div>
@@ -226,12 +228,11 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-si
 <div class="band">
   <div class="wrap">
     <div>
-      <div class="lab"><span class="ar">جهات عملت معها</span><span class="en">Companies I have worked with</span></div>
+      <div class="lab"><span class="ar">من الجهات التي عملت معها</span><span class="en">Some of the companies I have worked with</span></div>
       <div class="clients ltr"><span>Brandology</span><span>Al Sharq Channel</span><span>Procat Media</span><span>reachous</span><span>Rakaez</span><span>Softomatic</span><span>One Global</span></div>
     </div>
     <div class="stats">
       <div class="stat"><strong class="ltr">+6</strong><span class="ar">سنوات خبرة</span><span class="en">years</span></div>
-      <div class="stat"><strong class="ltr">9</strong><span class="ar">جهات عمل</span><span class="en">employers &amp; clients</span></div>
     </div>
   </div>
 </div>
@@ -401,8 +402,6 @@ document.addEventListener('click',e=>{
 $('lbX').addEventListener('click',close);
 $('lb').addEventListener('click',e=>{if(e.target.id=='lb')close()});
 addEventListener('keydown',e=>{if(e.key=='Escape')close()});
-const pdf=$('pdf');
-if(framed)pdf.style.display='none';else pdf.addEventListener('click',()=>window.print());
 }
 </script>
 </body>
