@@ -31,13 +31,15 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 .nav{display:flex;gap:22px;overflow-x:auto;flex:1;scrollbar-width:none}
 .nav a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}
 .nav a:hover{color:var(--ink)}
-.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:14px;font-family:inherit;cursor:pointer;min-height:42px}
+.lang{display:flex;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:3px;flex:none}
+.lang button{border:0;background:none;color:var(--mute);font:600 14px "Inter","IBM Plex Sans Arabic",sans-serif;min-width:44px;min-height:38px;border-radius:999px;cursor:pointer;padding:0 12px}
+html[lang=ar] .lang [data-l=ar],html[lang=en] .lang [data-l=en]{background:var(--acc);color:#06140c}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(max-width:760px){.nav{display:none}.bar .wrap{justify-content:space-between}}
 
 .hero{padding:56px 0 64px;background:radial-gradient(900px 520px at 10% 0,rgba(79,224,138,.10),transparent 60%),radial-gradient(700px 500px at 95% 90%,rgba(122,167,255,.07),transparent 60%)}
 .intro{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:56px;align-items:center}
-@media(max-width:900px){.intro{grid-template-columns:minmax(0,1fr);gap:28px}.pic{max-width:340px}}
+@media(max-width:900px){.intro{grid-template-columns:minmax(0,1fr);gap:22px}.pic{width:58%;max-width:240px}.hero{padding-top:28px}.hero h1.value{font-size:clamp(30px,8.5vw,44px)}}
 .pic{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#000;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 6px rgba(79,224,138,.08)}
 .pic img{width:100%;height:100%;object-fit:cover;display:block}
 .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 70%,rgba(11,13,12,.7))}
@@ -47,7 +49,7 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 .reel{margin-top:56px}
 .reel .lab{display:flex;justify-content:space-between;gap:12px}
 .role{color:var(--acc);font-weight:500;font-size:18px}
-.hero h1.value{font-size:clamp(36px,5.4vw,60px);line-height:1.4;margin:0 0 18px}
+.hero h1.value{font-size:clamp(36px,5.4vw,60px);line-height:1.4;margin:0 0 14px;text-wrap:balance}
 .who{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:14px}
 .nm{font:700 24px "Alexandria","Inter",sans-serif}
 .hero p{color:#d3d6d2;font-size:18px;margin:0 0 28px;max-width:54ch}
@@ -189,7 +191,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-si
       <a href="#tools"><span class="ar">الأدوات</span><span class="en">Tools</span></a>
       <a href="#contact"><span class="ar">التواصل</span><span class="en">Contact</span></a>
     </nav>
-    <button class="lang" id="lang" type="button" aria-label="Switch language"><span class="ar">English</span><span class="en">العربية</span></button>
+    <div class="lang" id="lang" role="group" aria-label="Language"><button type="button" data-l="ar" lang="ar">ع</button><button type="button" data-l="en">EN</button></div>
   </div>
 </header>
 
@@ -197,10 +199,10 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-si
 <div class="hero">
   <div class="wrap">
    <div class="intro">
-    <div class="pic"><span class="corner a"></span><span class="corner b"></span><img src="photo.jpg" alt="Abdallah Elghoul"><span class="tag"><span class="rec"></span>REC · ISTANBUL</span></div>
+    <div class="pic"><span class="corner a"></span><span class="corner b"></span><img src="photo.jpg" alt="Abdallah Elghoul"><span class="tag"><span class="rec"></span><span class="ar">إسطنبول</span><span class="en">ISTANBUL</span></span></div>
     <div>
       <h1 class="value"><span class="ar">قصتك تستحق أن تُرى.</span><span class="en">Your story deserves to be seen.</span></h1>
-      <div class="who"><span class="nm"><span class="ar">عبدالله الغول</span><span class="en">Abdallah Elghoul</span></span><span class="role"><span class="ar">مونتير ومصمم موشن جرافيك</span><span class="en">Video editor &amp; motion designer</span></span></div>
+      <div class="who"><span class="role"><span class="ar">مونتير ومصمم موشن جرافيك</span><span class="en">Video editor &amp; motion designer</span></span></div>
       <p class="ar">خبرة تزيد على ست سنوات في مونتاج الإعلانات التجارية والبرامج التلفزيونية والمحتوى الرقمي. تعاونت مع وكالات إعلانية وقنوات تلفزيونية وعلامات تجارية، وأقدّم خدمات ما بعد الإنتاج بشكل متكامل، بدءًا من بناء القصة البصرية وصولًا إلى النسخة النهائية، مع توظيف أحدث أدوات الذكاء الاصطناعي لرفع الجودة واختصار وقت التسليم.</p>
       <p class="en">Over six years of experience editing commercials, television programs and digital content. I have worked with advertising agencies, TV channels and brands, delivering complete post-production from shaping the visual story to the final master, and using the latest AI tools to raise quality and shorten delivery times.</p>
       <div class="btns">
@@ -387,7 +389,7 @@ $('skills').innerHTML=SK.ar.map((s,i)=>`<span class="chip">${both(s,SK.en[i])}</
 $('langs').innerHTML=LG.map(l=>`<div class="lg"><span>${both(l.ar,l.en)}</span><div class="bt"><i style="width:${l.p}%"></i></div><small>${both(l.la,l.le)}</small></div>`).join('');
 
 function setLang(l){const h=document.documentElement;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';try{localStorage.setItem('cvLang',l)}catch(e){}}
-$('lang').addEventListener('click',()=>setLang(document.documentElement.lang=='ar'?'en':'ar'));
+$('lang').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(b)setLang(b.dataset.l)});
 let saved='ar';try{saved=localStorage.getItem('cvLang')||'ar'}catch(e){}
 setLang(saved);
 
