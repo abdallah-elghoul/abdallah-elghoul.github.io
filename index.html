@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdallah Elghoul | CV</title>
+<meta name="claude:search" content="A bilingual Arabic and English portfolio CV page for a video editor and motion designer. Visitors watch selected commercial work (ads, promos, TV programs and reports), read work experience, see a personal animation channel, tools and contact buttons. Dark cinematic look styled like an editing timeline with green accents. Also called a video resume, showreel page, online CV or portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0d0c;--bg2:#111413;--card:#161a18;--line:#252b28;--ink:#eeebe4;--mute:#9aa39e;--acc:#4fe08a;--acc2:#7aa7ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic","Inter",system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:"Inter","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.6}
+a{color:inherit}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:600}
+h1,h2,.logo{font-family:"Alexandria","Inter",sans-serif;letter-spacing:-.2px}
+h1{font-weight:700}
+h2{font-size:clamp(28px,4vw,40px)}
+.sub{color:var(--mute);margin:10px 0 0;max-width:64ch;font-size:17px}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(11,13,12,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.logo{font-weight:700;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.rec{width:10px;height:10px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 0 4px rgba(255,77,77,.18)}
+.nav{display:flex;gap:22px;overflow-x:auto;flex:1;scrollbar-width:none}
+.nav a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}
+.nav a:hover{color:var(--ink)}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:14px;font-family:inherit;cursor:pointer;min-height:42px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:760px){.nav{display:none}.bar .wrap{justify-content:space-between}}
+
+.hero{padding:56px 0 64px;background:radial-gradient(900px 520px at 10% 0,rgba(79,224,138,.10),transparent 60%),radial-gradient(700px 500px at 95% 90%,rgba(122,167,255,.07),transparent 60%)}
+.intro{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:900px){.intro{grid-template-columns:minmax(0,1fr);gap:28px}.pic{max-width:340px}}
+.pic{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#000;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 6px rgba(79,224,138,.08)}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 70%,rgba(11,13,12,.7))}
+.pic .tag{position:absolute;z-index:1;bottom:14px;inset-inline-start:14px;display:flex;align-items:center;gap:8px;font:600 12px "Inter",sans-serif;background:rgba(0,0,0,.6);padding:5px 12px;border-radius:999px;direction:ltr}
+.corner{position:absolute;z-index:1;width:22px;height:22px;border:2px solid rgba(255,255,255,.7)}
+.corner.a{top:14px;left:14px;border-right:0;border-bottom:0}.corner.b{top:14px;right:14px;border-left:0;border-bottom:0}
+.reel{margin-top:56px}
+.reel .lab{display:flex;justify-content:space-between;gap:12px}
+.role{color:var(--acc);font-weight:500;font-size:18px}
+.hero h1{font-size:clamp(42px,6vw,64px);margin:8px 0 18px}
+.hero p{color:#d3d6d2;font-size:18px;margin:0 0 28px;max-width:54ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);font-family:inherit}
+.btn:hover{border-color:#3a423e}
+.btn.pri{background:var(--acc);color:#06140c;border-color:var(--acc)}
+.btn svg{width:18px;height:18px;flex:none}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px;color:var(--mute);font-size:14px}
+
+.editor{background:#0f1211;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;direction:ltr}
+@media(max-width:700px){.wall{grid-template-columns:repeat(3,minmax(0,1fr))}.wall a:nth-child(n+4){display:none}}
+.wall a{position:relative;display:block;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000 center/cover;transition:transform .3s}
+.wall a:nth-child(even){transform:translateY(22px)}
+.wall a:hover{transform:translateY(-4px)}
+.wall a:nth-child(even):hover{transform:translateY(18px)}
+.wall a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.75))}
+.wall span{position:absolute;bottom:10px;left:10px;right:10px;z-index:1;font-size:12px;font-weight:500;line-height:1.3}
+.tl{margin-top:34px;position:relative;direction:ltr;display:grid;gap:5px}
+.trk{display:grid;grid-template-columns:26px minmax(0,1fr);gap:6px;align-items:center}
+.trk b{font:600 10px ui-monospace,monospace;color:var(--mute);text-align:center}
+.lane{display:flex;gap:3px;height:30px}
+.lane i{display:block;border-radius:4px;background:#000 center/cover;border-top:3px solid var(--acc2);flex:1}
+.lane.a1{height:22px}
+.lane.a1 i{border:0;background:rgba(79,224,138,.16);-webkit-mask:repeating-linear-gradient(90deg,#000 0 2px,transparent 2px 4px)}
+.ph{position:absolute;top:-6px;bottom:0;left:40%;width:2px;background:#ff4d4d;animation:ph 16s linear infinite}
+.ph::before{content:"";position:absolute;top:0;left:-5px;border:6px solid transparent;border-top:8px solid #ff4d4d}
+@keyframes ph{from{left:32px}to{left:100%}}
+@media(prefers-reduced-motion:reduce){.ph{animation:none}html{scroll-behavior:auto}.wall a,.clip{transition:none}}
+
+.band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center}
+@media(max-width:900px){.band .wrap{grid-template-columns:minmax(0,1fr)}}
+.lab{color:var(--mute);font-size:14px;margin-bottom:10px}
+.clients{display:flex;flex-wrap:wrap;gap:10px 28px;font:600 17px "Inter",sans-serif;color:#c9cdc9}
+html[lang=ar] .clients{justify-content:flex-end}
+.stats{display:flex;gap:36px}
+.stat strong{display:block;font:600 clamp(30px,4vw,40px)/1 "Inter",sans-serif;color:var(--acc)}
+.stat span{color:var(--mute);font-size:14px}
+
+.grp{margin:44px 0 18px}
+.grp h3{font-size:20px}
+.grid{display:grid;gap:16px}
+.g-v{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g-h{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.g-v{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g-h,.g-3{grid-template-columns:minmax(0,1fr)}}
+.clip{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,transform .2s;color:inherit}
+.clip:hover{border-color:var(--acc);transform:translateY(-3px)}
+.th{position:relative;aspect-ratio:16/9;background:#000 center/cover no-repeat}
+.g-v .th{aspect-ratio:4/5}
+.play{position:absolute;inset:0;margin:auto;width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid rgba(255,255,255,.85);display:grid;place-items:center;opacity:0;transition:opacity .2s}
+.play::after{content:"";border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.clip:hover .play,.clip:focus-visible .play{opacity:1}
+.badge{position:absolute;top:10px;inset-inline-start:10px;background:var(--acc);color:#06140c;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px}
+.cb{padding:12px 14px 14px}
+.cb h3{font-size:16px;font-weight:500;line-height:1.45}
+.cb p{margin:2px 0 0;font-size:13px;color:var(--mute)}
+
+.xp{margin-top:32px;display:grid;gap:12px}
+.job{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 22px;position:relative;overflow:hidden}
+.job::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:4px;background:var(--acc2)}
+.job.now::before{background:var(--acc)}
+.when{font:500 14px "Inter",sans-serif;color:var(--mute);padding-top:2px}
+.job h3{font-size:18px}
+.org{color:var(--acc);font-size:15px;font-weight:500;font-family:"Inter","IBM Plex Sans Arabic",sans-serif}
+.job p{margin:6px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+.own{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+@media(max-width:900px){.own{grid-template-columns:minmax(0,1fr)}}
+.facts{display:flex;gap:32px;margin:24px 0}
+.facts strong{display:block;font:600 30px/1 "Inter",sans-serif;color:var(--acc)}
+.facts span{color:var(--mute);font-size:14px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.flow>span{font-size:14px;padding:6px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+
+.kit{margin-top:34px;background:#0f1211;border:1px solid var(--line);border-radius:20px;padding:18px;display:grid;gap:10px}
+.trow{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;align-items:center}
+.tname{font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+.tname b{font:600 11px ui-monospace,monospace;color:var(--ink);background:var(--line);border-radius:5px;padding:2px 6px;direction:ltr}
+.clips{display:flex;flex-wrap:wrap;gap:8px}
+.tc2{display:flex;align-items:center;gap:10px;padding:10px 14px 10px 10px;border-radius:10px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c);flex:1 1 220px;max-width:360px;transition:transform .2s,border-color .2s}
+.tc2:hover{transform:translateY(-2px);border-color:var(--c)}
+html[lang=ar] .tc2{padding:10px 10px 10px 14px}
+.ic{width:40px;height:40px;border-radius:9px;display:grid;place-items:center;font:700 15px "Inter",sans-serif;flex:none;background:color-mix(in srgb,var(--c) 18%,#0b0d0c);color:var(--c)}
+.tc2 strong{display:block;font:600 14px "Inter",sans-serif;line-height:1.3}
+.tc2 small{color:var(--mute);font-size:13px;line-height:1.4;display:block}
+@media(max-width:640px){.trow{grid-template-columns:minmax(0,1fr);gap:8px}}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:44px;margin-top:40px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.h3s{font-size:15px;color:var(--mute);font-weight:500;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;background:var(--bg2)}
+.langs{display:grid;gap:12px}
+.lg{display:grid;grid-template-columns:100px minmax(0,1fr) 90px;gap:12px;align-items:center;font-size:15px}
+.lg .bt{height:8px;background:var(--line);border-radius:4px;overflow:hidden;display:flex}
+.lg .bt i{display:block;height:100%;background:var(--acc)}
+.lg small{color:var(--mute)}
+
+.contact{text-align:center;padding:96px 0;background:radial-gradient(600px 300px at 50% 0,rgba(79,224,138,.12),transparent 70%)}
+.contact h2{font-size:clamp(32px,5vw,48px)}
+.contact .btns,.contact .meta{justify-content:center}
+.contact .btns{margin-top:30px}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-size:13px;text-align:center}
+
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:50;display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lb .box{width:min(1000px,100%)}
+.lb .fr{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.lb.vert .box{width:min(420px,100%)}
+.lb.vert .fr{aspect-ratio:9/16;max-height:80vh;margin:auto}
+.lb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lb .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+.lb .x{min-height:44px;min-width:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+
+@media print{
+  .bar,.lb,.btns,.play,.ph,.tl{display:none!important}
+  body{background:#fff;color:#111}
+  section{padding:24px 0;break-inside:avoid}
+  .band,.job,.tool,.clip,.editor,.chip{background:#fff!important;border-color:#ccc!important}
+  .stat strong,.role,.org,.facts strong{color:#167a42!important}
+  .sub,.job p,.cb p,.meta,.lab{color:#444!important}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="logo"><span class="rec"></span><span class="ar">عبدالله الغول</span><span class="en">Abdallah Elghoul</span></div>
+    <nav class="nav">
+      <a href="#work"><span class="ar">الأعمال</span><span class="en">Work</span></a>
+      <a href="#experience"><span class="ar">الخبرة</span><span class="en">Experience</span></a>
+      <a href="#omar"><span class="ar">مشروع خاص</span><span class="en">Own project</span></a>
+      <a href="#tools"><span class="ar">الأدوات</span><span class="en">Tools</span></a>
+      <a href="#contact"><span class="ar">التواصل</span><span class="en">Contact</span></a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language"><span class="ar">English</span><span class="en">العربية</span></button>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+   <div class="intro">
+    <div class="pic"><span class="corner a"></span><span class="corner b"></span><img src="photo.jpg" alt="Abdallah Elghoul"><span class="tag"><span class="rec"></span>REC · ISTANBUL</span></div>
+    <div>
+      <div class="role"><span class="ar">مونتير ومصمم موشن جرافيك</span><span class="en">Video editor &amp; motion designer</span></div>
+      <h1><span class="ar">عبدالله الغول</span><span class="en">Abdallah Elghoul</span></h1>
+      <p class="ar">مونتير ومصمم موشن جرافيك بخبرة تتجاوز ست سنوات في الإعلانات التجارية والبرامج التلفزيونية ومحتوى منصات التواصل. أعمل مع الوكالات والقنوات والعلامات التجارية على تحويل المادة الخام إلى فيديو واضح الرسالة ومتقن الإيقاع، وأوظّف أدوات الذكاء الاصطناعي لتسريع الإنتاج ورفع جودته.</p>
+      <p class="en">Video editor and motion designer with six-plus years in commercials, TV programs and social media content. I work with agencies, channels and brands to turn raw footage into videos with a clear message and tight pacing, and I use AI tools to speed up production and raise its quality.</p>
+      <div class="btns">
+        <a class="btn pri" href="#work"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span class="ar">شاهد الأعمال</span><span class="en">See the work</span></a>
+        <a class="btn" href="https://wa.me/905538394708" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="ar">تواصل عبر واتساب</span><span class="en">WhatsApp</span></a>
+        <button class="btn" id="pdf" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><span class="ar">نسخة PDF</span><span class="en">PDF version</span></button>
+      </div>
+      <div class="meta"><span class="ltr">+90 553 839 47 08</span><span class="ltr">abdallahalghol22@gmail.com</span><span class="ar">إسطنبول، تركيا</span><span class="en">Istanbul, Turkey</span></div>
+    </div>
+
+   </div>
+    <div class="reel">
+     <div class="lab"><span><span class="ar">لقطات من أعمالي التجارية</span><span class="en">From my commercial work</span></span></div>
+     <div class="editor">
+      <div class="wall" id="wall"></div>
+      <div class="tl" aria-hidden="true">
+        <div class="trk"><b>V1</b><div class="lane" id="v1"></div></div>
+        <div class="trk"><b>A1</b><div class="lane a1"><i></i></div></div>
+        <span class="ph"></span>
+      </div>
+     </div>
+    </div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="wrap">
+    <div>
+      <div class="lab"><span class="ar">جهات عملت معها</span><span class="en">Companies I have worked with</span></div>
+      <div class="clients ltr"><span>Brandology</span><span>Al Sharq Channel</span><span>Procat Media</span><span>reachous</span><span>Rakaez</span><span>Softomatic</span><span>One Global</span></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong class="ltr">+6</strong><span class="ar">سنوات خبرة</span><span class="en">years</span></div>
+      <div class="stat"><strong class="ltr">9</strong><span class="ar">جهات عمل</span><span class="en">employers &amp; clients</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <h2><span class="ar">أعمال تجارية مختارة</span><span class="en">Selected commercial work</span></h2>
+    <p class="sub"><span class="ar">إعلانات وفيديوهات ترويجية، وبرامج وتقارير أنتجتها لشركات وقنوات ومؤسسات. اضغط على أي عمل لمشاهدته.</span><span class="en">Ads, promos, programs and reports made for companies, channels and organizations. Click any piece to watch it.</span></p>
+
+    <div class="grp"><h3><span class="ar">إعلانات وفيديوهات ترويجية</span><span class="en">Ads and promos</span></h3></div>
+    <div class="grid g-v" id="ads"></div>
+    <div class="grid g-h" id="ads2" style="margin-top:16px"></div>
+
+    <div class="grp"><h3><span class="ar">برامج وتقارير</span><span class="en">Programs and reports</span></h3></div>
+    <div class="grid g-v" id="news"></div>
+
+    <div class="btns" style="margin-top:30px"><a class="btn" href="https://drive.google.com/drive/folders/1jj7IIwzW2Aqi8ZZ81ATY86-hiIuC5JWg" target="_blank" rel="noopener"><span class="ar">جميع الأعمال على Google Drive</span><span class="en">All work on Google Drive</span></a></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2><span class="ar">الخبرة المهنية</span><span class="en">Experience</span></h2>
+    <div class="xp" id="xp"></div>
+  </div>
+</section>
+
+<section id="omar">
+  <div class="wrap own">
+    <div>
+      <h2><span class="ar">مشروع خاص: قناة حكايات عمر</span><span class="en">Own project: Hekayat Omar</span></h2>
+      <p class="sub"><span class="ar">قناة على يوتيوب تروي سِيَر الصحابة بأسلوب الأنمي. أتولى إنتاج كل حلقة بالكامل، وهي تجربة عملية لما يتيحه الذكاء الاصطناعي في صناعة فيلم رسوم متحركة كامل بفريق من شخص واحد.</span><span class="en">A YouTube channel telling the stories of the Prophet's Companions in anime style. I produce every episode end to end, a working test of what AI makes possible for a one-person animation team.</span></p>
+      <div class="facts">
+        <div><strong class="ltr">+64K</strong><span class="ar">مشاهدة إجمالية</span><span class="en">total views</span></div>
+        <div><strong class="ltr">51K</strong><span class="ar">مشاهدة لأعلى حلقة</span><span class="en">views on the top episode</span></div>
+      </div>
+      <div class="flow" id="flow"></div>
+      <a class="btn" href="https://www.youtube.com/@hekayat_omar" target="_blank" rel="noopener"><span class="ar">زيارة القناة</span><span class="en">Visit the channel</span></a>
+    </div>
+    <div class="grid g-3" id="anime"></div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <h2><span class="ar">الأدوات والمهارات</span><span class="en">Tools and skills</span></h2>
+    <p class="sub"><span class="ar">أجمع بين أدوات المونتاج الاحترافية وأحدث أدوات الذكاء الاصطناعي في سير عمل واحد، من الفكرة والكتابة إلى الصورة والصوت والمونتاج النهائي.</span><span class="en">I combine professional editing software with the latest AI tools in one workflow, from idea and script to image, sound and the final cut.</span></p>
+    <div class="kit" id="kit"></div>
+    <div class="two">
+      <div>
+        <div class="h3s"><span class="ar">المهارات</span><span class="en">Skills</span></div>
+        <div class="chips" id="skills"></div>
+      </div>
+      <div>
+        <div class="h3s"><span class="ar">اللغات</span><span class="en">Languages</span></div>
+        <div class="langs" id="langs"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2><span class="ar">لنعمل معًا على مشروعك القادم</span><span class="en">Let's work on your next project</span></h2>
+    <p class="sub" style="margin:12px auto 0"><span class="ar">يسعدني تواصلك عبر واتساب أو البريد الإلكتروني.</span><span class="en">Reach me on WhatsApp or by email.</span></p>
+    <div class="btns">
+      <a class="btn pri" href="https://wa.me/905538394708" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+      <a class="btn" href="mailto:abdallahalghol22@gmail.com"><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/abdallah-elghoul/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="meta"><span class="ltr">+90 553 839 47 08</span><span class="ltr">abdallahalghol22@gmail.com</span></div>
+  </div>
+</section>
+</main>
+
+<footer><span class="ar">عبدالله الغول · مونتير ومصمم موشن جرافيك · إسطنبول</span><span class="en">Abdallah Elghoul · Video editor &amp; motion designer · Istanbul</span></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video">
+  <div class="box">
+    <div class="fr" id="fr"></div>
+    <div class="row"><a class="btn" id="lbOpen" href="#" target="_blank" rel="noopener"><span class="ar">فتح في صفحة جديدة</span><span class="en">Open in new tab</span></a><button class="x" id="lbX" type="button" aria-label="Close">×</button></div>
+  </div>
+</div>
+
+<script>
+{
+const V={
+ ispec:{d:'1isSGXHQb7COTCGvlPetb1VFML7rUGyC_',vt:1,ar:'إعلان ترويجي لشركة ISPEC',en:'ISPEC promo',ta:'إعلان · فيديو عمودي',te:'Ad · vertical'},
+ tech:{d:'1jKD3KiGd1_X2qt9neV_Y-WflSog2tABd',vt:1,ar:'نتاج التقنية',en:'Tech Output',ta:'فيديو ترويجي',te:'Promo'},
+ women:{d:'1nha_gOuosM7bB2lmBrhm5pvTNkL-cTmq',vt:1,ar:'نساء كان لهن دور',en:'Women who made a difference',ta:'فيديو توعوي',te:'Awareness video'},
+ haya:{d:'1SxNWoL4s1rolNhpTI3YK1PZh_fVOwNWa',vt:1,ar:'حياء وحماية',en:'Modesty and protection',ta:'فيديو توعوي',te:'Awareness video'},
+ ai:{d:'1SVt6aoxIjM8G2sRku5DQs9Lv9sMysbqK',ar:'فيديو ترويجي مُنتَج بالذكاء الاصطناعي',en:'AI-produced promo',ta:'ذكاء اصطناعي · موشن جرافيك',te:'AI · motion graphics'},
+ ihya:{d:'1hX-LH5Y28yapw16WSG8WdHIfyq0EtKdf',ar:'حصاد إحياء: الحصاد السنوي',en:'Ihya: annual highlights',ta:'فيديو مؤسسي',te:'Corporate video'},
+ marsad:{d:'1LBwLtiheIvRLzX_DvAZriEqQnJzkLynv',vt:1,ar:'برنامج المرصد',en:'Al-Marsad program',ta:'برنامج',te:'Program'},
+ scen:{d:'15gNQiwer1MgAC70KNpFxCd1esOSLUu0i',vt:1,ar:'برنامج سيناريوهات',en:'Scenarios program',ta:'برنامج',te:'Program'},
+ talk:{d:'1IOvnNZvCI75ri9dx8NVfXrC4eYZROqUA',vt:1,ar:'لقاء حواري',en:'Interview piece',ta:'مقابلة',te:'Interview'},
+ rep:{d:'1ykEUXgJ4HYuIVkijHW-bnSNb4dbMkJVQ',vt:1,ar:'تقرير ميداني',en:'Field report',ta:'تقرير إخباري',te:'News report'},
+ a1:{yt:'GC0EgjR5ZJU',ar:'أبو عبيدة بن الجراح',en:'Abu Ubaidah ibn al-Jarrah',v:'51K'},
+ a2:{yt:'iMdRqI1Jwik',ar:'عمير بن وهب',en:'Umayr ibn Wahb',v:'6.3K'},
+ a3:{yt:'5jRo8qoImGc',ar:'معاذ بن جبل',en:'Muadh ibn Jabal',v:'1.9K'}
+};
+const XP=[
+ {w:'Jun 2024 – Oct 2026',ar:'مونتير',en:'Video editor',o:'Brandology',now:1,da:'مونتاج الإعلانات ومحتوى منصات التواصل لعملاء الوكالة.',de:'Editing ads and social media content for the agency\u2019s clients.'},
+ {w:'Mar 2021 – Jun 2024',ar:'مونتير مستقل',en:'Freelance video editor',o:'reachous Agency · Procat Media · Al Sharq Channel · Rakaez',da:'برامج وتقارير وفيديوهات ترويجية لقنوات ووكالات ومؤسسات.',de:'Programs, reports and promos for channels, agencies and organizations.'},
+ {w:'Mar 2021 – Jun 2022',ar:'مونتير',en:'Video editor',o:'Softomatic Software Solution',da:'فيديوهات تعريفية وترويجية لمنتجات برمجية.',de:'Explainer and promo videos for software products.'},
+ {w:'Dec 2020 – Feb 2021',ar:'مونتير',en:'Video editor',o:'Bomo Suits Residence',da:'محتوى تسويقي على منصات التواصل.',de:'Marketing content for social media.'},
+ {w:'Dec 2019 – Jul 2020',ar:'مونتير مبتدئ',en:'Junior video editor',o:'One Global',da:'',de:''},
+ {w:'Jun 2019 – Dec 2019',ar:'مونتير متدرب',en:'Video editor intern',o:'Basmilla Agency',da:'',de:''}
+];
+const KIT=[
+ {k:'V1',ar:'المونتاج والموشن',en:'Editing & motion',t:[
+  {s:'Pr',c:'#a78bfa',n:'Premiere Pro',ar:'المونتاج وتصحيح الألوان',en:'Editing & color'},
+  {s:'Ae',c:'#c4a1ff',n:'After Effects',ar:'الموشن جرافيك والمؤثرات',en:'Motion graphics & VFX'}]},
+ {k:'V2',ar:'التصميم',en:'Design',t:[
+  {s:'Ps',c:'#5fb6ff',n:'Photoshop',ar:'معالجة الصور والصور المصغّرة',en:'Images & thumbnails'},
+  {s:'Ai',c:'#ffb13b',n:'Illustrator',ar:'التصميم الجرافيكي',en:'Graphic design'}]},
+ {k:'AI',ar:'توليد الصورة والفيديو',en:'Image & video generation',t:[
+  {s:'Hf',c:'#4fe08a',n:'Higgsfield',ar:'توليد الفيديو والتحريك بجميع نماذجه',en:'Video generation & animation, all models'},
+  {s:'G',c:'#8ab4f8',n:'Google Gemini & Flow',ar:'توليد الصور والفيديو',en:'Image & video generation'}]},
+ {k:'A1',ar:'الصوت',en:'Sound',t:[
+  {s:'11',c:'#e8e8e8',n:'ElevenLabs',ar:'التعليق الصوتي والأصوات',en:'Voiceover & voices'}]},
+ {k:'TX',ar:'الكتابة والتخطيط',en:'Writing & planning',t:[
+  {s:'C',c:'#e9967a',n:'Claude',ar:'السكريبت والبحث',en:'Scripts & research'},
+  {s:'GPT',c:'#74d6b5',n:'ChatGPT',ar:'الأفكار والصياغة',en:'Ideas & copy'}]}
+];
+const SK={ar:['مونتاج الإعلانات','الموشن جرافيك','تصحيح الألوان','السرد البصري','محتوى منصات التواصل','الإنتاج بالذكاء الاصطناعي','هندسة الأوامر (Prompting)','تصميم الصور المصغّرة'],en:['Ad editing','Motion graphics','Color grading','Visual storytelling','Social media content','AI production','Prompt engineering','Thumbnail design']};
+const LG=[{ar:'العربية',en:'Arabic',p:100,la:'اللغة الأم',le:'Native'},{ar:'الإنجليزية',en:'English',p:70,la:'جيد',le:'Good'},{ar:'التركية',en:'Turkish',p:50,la:'متوسط',le:'Intermediate'}];
+const FLOW={ar:['الكتابة','تصميم الشخصيات','التحريك','التعليق الصوتي','المونتاج','النشر'],en:['Script','Characters','Animation','Voiceover','Edit','Publish']};
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const both=(a,e)=>`<span class="ar">${esc(a)}</span><span class="en">${esc(e)}</span>`;
+const img=x=>x.yt?`thumbs/yt_${x.yt}.jpg`:`thumbs/d_${x.d}.jpg`;
+const url=x=>x.yt?`https://www.youtube.com/watch?v=${x.yt}`:`https://drive.google.com/file/d/${x.d}/view`;
+const emb=x=>x.yt?`https://www.youtube-nocookie.com/embed/${x.yt}?autoplay=1&rel=0`:`https://drive.google.com/file/d/${x.d}/preview`;
+const card=k=>{const x=V[k];return `<a class="clip" href="${url(x)}" target="_blank" rel="noopener" data-v="${k}">
+  <div class="th" style="background-image:url('${img(x)}')">${x.v?`<span class="badge">${x.v} <span class="ar">مشاهدة</span><span class="en">views</span></span>`:''}<span class="play"></span></div>
+  <div class="cb"><h3>${both(x.ar,x.en)}</h3>${x.ta?`<p>${both(x.ta,x.te)}</p>`:''}</div></a>`};
+
+$('wall').innerHTML=['ispec','marsad','tech','talk','women','scen'].map(k=>{const x=V[k];return `<a href="${url(x)}" target="_blank" rel="noopener" data-v="${k}" style="background-image:url('${img(x)}')"><span>${both(x.ar,x.en)}</span></a>`}).join('');
+$('v1').innerHTML=['ai','ihya','rep','haya','ispec','tech','marsad'].map((k,i)=>`<i style="background-image:url('${img(V[k])}');flex:${[1.6,1.2,.8,1,1.3,.9,1.1][i]}"></i>`).join('');
+$('ads').innerHTML=['ispec','tech','women','haya'].map(card).join('');
+$('ads2').innerHTML=['ai','ihya'].map(card).join('');
+$('news').innerHTML=['marsad','scen','talk','rep'].map(card).join('');
+$('anime').innerHTML=['a1','a2','a3'].map(card).join('');
+$('flow').innerHTML=FLOW.ar.map((s,i)=>`<span>${both(s,FLOW.en[i])}</span>`).join('');
+$('xp').innerHTML=XP.map(j=>`<div class="job${j.now?' now':''}"><div class="when ltr">${j.w}</div><div><h3>${both(j.ar,j.en)}</h3><div class="org">${esc(j.o)}</div>${j.da?`<p>${both(j.da,j.de)}</p>`:''}</div></div>`).join('');
+$('kit').innerHTML=KIT.map(r=>`<div class="trow"><div class="tname"><b>${r.k}</b>${both(r.ar,r.en)}</div><div class="clips">${r.t.map(t=>`<div class="tc2" style="--c:${t.c}"><span class="ic">${t.s}</span><div><strong>${esc(t.n)}</strong><small>${both(t.ar,t.en)}</small></div></div>`).join('')}</div></div>`).join('');
+$('skills').innerHTML=SK.ar.map((s,i)=>`<span class="chip">${both(s,SK.en[i])}</span>`).join('');
+$('langs').innerHTML=LG.map(l=>`<div class="lg"><span>${both(l.ar,l.en)}</span><div class="bt"><i style="width:${l.p}%"></i></div><small>${both(l.la,l.le)}</small></div>`).join('');
+
+function setLang(l){const h=document.documentElement;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';try{localStorage.setItem('cvLang',l)}catch(e){}}
+$('lang').addEventListener('click',()=>setLang(document.documentElement.lang=='ar'?'en':'ar'));
+let saved='ar';try{saved=localStorage.getItem('cvLang')||'ar'}catch(e){}
+setLang(saved);
+
+// Inline player when the page is hosted on its own; inside a frame, links open normally.
+const framed=window.self!==window.top;
+function close(){$('lb').classList.remove('on');$('fr').innerHTML=''}
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-v]');if(!c||framed)return;
+  e.preventDefault();const x=V[c.dataset.v];
+  $('fr').innerHTML=`<iframe src="${emb(x)}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+  $('lbOpen').href=url(x);$('lb').classList.toggle('vert',!!x.vt);$('lb').classList.add('on');$('lbX').focus();
+});
+$('lbX').addEventListener('click',close);
+$('lb').addEventListener('click',e=>{if(e.target.id=='lb')close()});
+addEventListener('keydown',e=>{if(e.key=='Escape')close()});
+const pdf=$('pdf');
+if(framed)pdf.style.display='none';else pdf.addEventListener('click',()=>window.print());
+}
+</script>
+</body>
+</html>
